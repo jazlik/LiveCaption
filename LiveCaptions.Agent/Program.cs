@@ -19,8 +19,10 @@ var language = args.Length > 0 ? args[0] : "de-DE";
 var speechConfig = SpeechConfig.FromSubscription(speechOptions.SpeechKey, speechOptions.Region);
 speechConfig.SpeechRecognitionLanguage = language;
 
-var inputDevice = string.IsNullOrWhiteSpace(speechOptions.InputDeviceId) ? "default input" : speechOptions.InputDeviceId;
-using var audioConfig = string.IsNullOrWhiteSpace(speechOptions.InputDeviceId)
+var useDefaultInput = string.IsNullOrWhiteSpace(speechOptions.InputDeviceId);
+var inputDevice = useDefaultInput ? "default input" : speechOptions.InputDeviceId;
+
+using var audioConfig = useDefaultInput
     ? AudioConfig.FromDefaultMicrophoneInput()
     : AudioConfig.FromMicrophoneInput(speechOptions.InputDeviceId);
 
