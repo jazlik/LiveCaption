@@ -36,7 +36,7 @@ Tests           → Domain, Application
 
 ```
 LiveCaptions.Domain/
-  Entities/                     # CaptionSession, Caption
+  Entities/                     # Session, TranscriptSegment
   Enums/                        # np. SessionStatus
 
 LiveCaptions.Application/
@@ -46,11 +46,10 @@ LiveCaptions.Application/
   DependencyInjection.cs        # AddApplication()
 
 LiveCaptions.Infrastructure/
-  Persistence/
-    AppDbContext.cs
-    Configurations/             # mapowania EF
-    Repositories/
-    Migrations/
+  AppDbContext.cs
+  Configurations/             # mapowania EF
+  Repositories/
+  Migrations/
   DependencyInjection.cs        # AddInfrastructure()
 
 LiveCaptions.Contracts/
