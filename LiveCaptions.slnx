@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="LiveCaptions.Agent/LiveCaptions.Agent.csproj" />
+  <Project Path="LiveCaptions.Api/LiveCaptions.Api.csproj" />
+  <Project Path="LiveCaptions.Application/LiveCaptions.Application.csproj" />
+  <Project Path="LiveCaptions.Contracts/LiveCaptions.Contracts.csproj" />
+  <Project Path="LiveCaptions.Domain/LiveCaptions.Domain.csproj" />
+  <Project Path="LiveCaptions.Infrastructure/LiveCaptions.Infrastructure.csproj" />
+  <Project Path="LiveCaptions.Tests/LiveCaptions.Tests.csproj" />
+</Solution>

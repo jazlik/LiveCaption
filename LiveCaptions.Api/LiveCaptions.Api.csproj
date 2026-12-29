@@ -10,4 +10,10 @@
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\LiveCaptions.Application\LiveCaptions.Application.csproj" />
+    <ProjectReference Include="..\LiveCaptions.Contracts\LiveCaptions.Contracts.csproj" />
+    <ProjectReference Include="..\LiveCaptions.Infrastructure\LiveCaptions.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -18,4 +18,9 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\LiveCaptions.Application\LiveCaptions.Application.csproj" />
+    <ProjectReference Include="..\LiveCaptions.Domain\LiveCaptions.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
