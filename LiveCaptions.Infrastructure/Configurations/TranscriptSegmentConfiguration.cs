@@ -8,8 +8,6 @@ namespace LiveCaptions.Infrastructure.Configurations
     {
         public void Configure(EntityTypeBuilder<TranscriptSegment> builder)
         {
-            builder.HasIndex(segment => segment.SessionId);
-
             builder.HasIndex(segment => new { segment.SessionId, segment.OffsetMs })
                 .IncludeProperties(segment => segment.Text);
 
